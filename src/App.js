@@ -1,10 +1,7 @@
-import logo from './logo.svg';
 import './App.css';
 
-
-
-function HolaMundo(){
-  return <h1>Hola mundo</h1>
+function HolaMundo() {
+  return <h1>Hola mundo</h1>;
 }
 
 function App() {
@@ -12,4 +9,3 @@ function App() {
 }
 
 export default App;
-//ahora voya  comentar esto
